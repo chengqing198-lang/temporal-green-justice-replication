@@ -1,0 +1,16 @@
+date,iso_weekday,calendar_day_type,holiday_name,protocol_incomplete_flag,author_documented_missing_flag,author_plot_inserts_prior_gap_before_date,complete_graph_count,temperature_2m_max,temperature_2m_min,temperature_2m_mean,precipitation_sum,precipitation_hours,event_date,day_offset,role,complete_segments
+2014-01-05,7,rest_day,,False,False,False,0,,,,,,2014-01-26,-21,control,
+2014-01-12,7,rest_day,,False,False,False,4,8.38700008392334,2.0369999408721924,4.480749607086182,0.5,2.0,2014-01-26,-14,control,"afternoon,evening,morning,noon"
+2014-01-19,7,rest_day,,False,False,False,4,9.237000465393066,-0.16300000250339508,4.584916114807129,0.0,0.0,2014-01-26,-7,control,"afternoon,evening,morning,noon"
+2014-01-26,7,adjusted_workday,,False,False,False,4,8.88700008392334,0.8869999647140503,5.0370001792907715,0.0,0.0,2014-01-26,0,event,"afternoon,evening,morning,noon"
+2014-02-09,7,rest_day,,False,False,False,4,3.5869998931884766,-0.9629999995231628,1.3661669492721558,1.5,7.0,2014-01-26,14,control,"afternoon,evening,morning,noon"
+2014-02-16,7,rest_day,,True,True,False,0,,,,,,2014-01-26,21,control,
+2014-02-23,7,rest_day,,False,False,False,0,,,,,,2014-01-26,28,control,
+2014-01-11,6,rest_day,,False,False,False,4,6.736999988555908,3.687000036239624,5.376583099365234,9.59999942779541,23.0,2014-02-08,-28,control,"afternoon,evening,morning,noon"
+2014-01-18,6,rest_day,,False,False,False,4,8.087000846862793,-1.4129999876022339,3.4078330993652344,0.0,0.0,2014-02-08,-21,control,"afternoon,evening,morning,noon"
+2014-01-25,6,rest_day,,False,False,False,4,16.536998748779297,4.936999797821045,9.31408405303955,0.0,0.0,2014-02-08,-14,control,"afternoon,evening,morning,noon"
+2014-02-08,6,adjusted_workday,,False,False,False,0,,,,,,2014-02-08,0,event,
+2014-02-15,6,rest_day,,True,True,False,0,,,,,,2014-02-08,7,control,
+2014-02-22,6,rest_day,,False,False,False,0,,,,,,2014-02-08,14,control,
+2014-03-01,6,rest_day,,False,False,False,4,6.736999988555908,2.986999988555908,5.009916305541992,0.8999999761581421,3.0,2014-02-08,21,control,"afternoon,evening,morning,noon"
+2014-03-08,6,rest_day,,False,False,False,4,7.436999797821045,0.43699997663497925,4.449499607086182,0.5,3.0,2014-02-08,28,control,"afternoon,evening,morning,noon"
