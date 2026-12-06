@@ -1,0 +1,313 @@
+{
+  "title": "Work schedules change which neighbourhoods appear well served by urban parks",
+  "author": "Chenchen Wang",
+  "orcid": "0009-0005-4884-3861",
+  "license": "MIT",
+  "affiliations": [
+    "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China",
+    "Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China",
+    "University of Chinese Academy of Sciences, Beijing 100049, China"
+  ],
+  "corresponding_author": "wangchengzhi22@mails.ucas.ac.cn",
+  "derived_csv_count": 41,
+  "derived_csv_bytes": 15608247,
+  "source_data_distribution": "Aggregate inputs and estimates only",
+  "figure_reproduction": "All four vector PDFs matched the archived originals byte for byte.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 835,
+      "sha256": "720f9c7f8737cd8908428cb1827ed49a5cec8f35a359b3866ddc136d040952c6"
+    },
+    {
+      "path": "derived_data/beijing_destination_totals.csv",
+      "bytes": 79652,
+      "sha256": "0125196059508c217341579091231271d8bcf47539d0f0fdfe58376f71157e8c"
+    },
+    {
+      "path": "derived_data/beijing_districts_km.csv",
+      "bytes": 136121,
+      "sha256": "5055b0b1f37c2738681a767fda90494d030be8e485df4ba8356b9133ab29f88e"
+    },
+    {
+      "path": "derived_data/beijing_matched_days.csv",
+      "bytes": 6300,
+      "sha256": "1f55f53312629eb29d0fcb5b40f0de7675a10df29d8af09d014e5300c4a9b6e0"
+    },
+    {
+      "path": "derived_data/beijing_models.csv",
+      "bytes": 112831,
+      "sha256": "9fed7a19878b5cfb634dc3bd455f577742e6172868badf07d72e722418507946"
+    },
+    {
+      "path": "derived_data/beijing_origins.csv",
+      "bytes": 461834,
+      "sha256": "29fd3762d60b571119c7bdabe6cf9fb5e882270adc265505316bd01b143436c8"
+    },
+    {
+      "path": "derived_data/beijing_parks.csv",
+      "bytes": 23606,
+      "sha256": "887e177695ef08a681197acf5f7b6415b795234c79bf85ff4aa4099a8364b843"
+    },
+    {
+      "path": "derived_data/beijing_rail_km.csv",
+      "bytes": 238665,
+      "sha256": "be186e99a3d1e7b215e7d221f2db318d546599fc67d4bf68198b98c117bde1e0"
+    },
+    {
+      "path": "derived_data/beijing_residential_measures.csv",
+      "bytes": 1209328,
+      "sha256": "0c6634e50ba62979fbb9b622f3ba577be65c42d861f9500fabde3f2036b334b0"
+    },
+    {
+      "path": "derived_data/beijing_rivers_km.csv",
+      "bytes": 89355,
+      "sha256": "4a246660d4c913a95e89a83a7e20803544cf8a2458e48b51da37862dcd08c897"
+    },
+    {
+      "path": "derived_data/beijing_water_km.csv",
+      "bytes": 689586,
+      "sha256": "839b432abcc3a0803f9dfe31f5172121a30e8d311a98b0c3aa6d6bdb814b3ab1"
+    },
+    {
+      "path": "derived_data/curves.csv",
+      "bytes": 52473,
+      "sha256": "b8496cea55e45d42c601a8ad8b85d9e795ae6f489e88c8ea0433c2166f404d0d"
+    },
+    {
+      "path": "derived_data/fig2_hexbin_and_radial.csv",
+      "bytes": 1701009,
+      "sha256": "728a1a9e1c981117fe99e1053d6de7dc4f88db26bbe1ae038e588730eba64fa9"
+    },
+    {
+      "path": "derived_data/fig3_od_rays_and_strips.csv",
+      "bytes": 659334,
+      "sha256": "0d85ae3d323c03dad8ea55da450f947b9c4acb46f7e132508fb3381744485052"
+    },
+    {
+      "path": "derived_data/inequality.csv",
+      "bytes": 503348,
+      "sha256": "98996aaf9fb1ca0597e84f5f9c83df55056efb310455073691f5f1abdc4fcaed"
+    },
+    {
+      "path": "derived_data/landmark_points_km.csv",
+      "bytes": 815,
+      "sha256": "dacfec35fcacff8695623228a2a34dee3dd77ae786dc3c14edb960d1db4f47bc"
+    },
+    {
+      "path": "derived_data/placebos.csv",
+      "bytes": 31940,
+      "sha256": "bd2724dfcd025b0e33c3a5edf0b9d73af56bd6a5f986f982526f186e1e6ad692"
+    },
+    {
+      "path": "derived_data/reversals.csv",
+      "bytes": 2283973,
+      "sha256": "fa8e907682511ba65a423edf23e7782b3192416e3e248b923a24fb040e52761b"
+    },
+    {
+      "path": "derived_data/shanghai_coverage.csv",
+      "bytes": 37533,
+      "sha256": "73ee9678b8a4edca0a01f7ff743fbe2b90f996ca98ba0f38b834dc206d5445a9"
+    },
+    {
+      "path": "derived_data/shanghai_districts_km.csv",
+      "bytes": 111147,
+      "sha256": "9bb0e4756f25928528a025bc500d2f9a561e76dd5034e5dd0623ef3093311339"
+    },
+    {
+      "path": "derived_data/shanghai_matched_days.csv",
+      "bytes": 2242,
+      "sha256": "8e19733ded010d8861c26eaaf814014526daed12101025888565abc7ab4b1d6d"
+    },
+    {
+      "path": "derived_data/shanghai_models.csv",
+      "bytes": 122777,
+      "sha256": "520c9366ad5e51e49db4d9eaa9192c7b0e9ddf7e4d94dd3bf1a8c9abb4d0b8a9"
+    },
+    {
+      "path": "derived_data/shanghai_origins.csv",
+      "bytes": 745384,
+      "sha256": "abb8670af54d863b5e0db7c63401a058c6b265b2324f8a484c7a4a7ab100f8b0"
+    },
+    {
+      "path": "derived_data/shanghai_parks.csv",
+      "bytes": 9924,
+      "sha256": "215c7a35c960acee19f4cc8a84deed8bdd657e5a7f46e00899fa8c8de26d1e9e"
+    },
+    {
+      "path": "derived_data/shanghai_rail_km.csv",
+      "bytes": 262215,
+      "sha256": "e2019a9a16dd4b0647f8267328f2ac96b3b356fdd2dfbb1943a3f81edd2e7c80"
+    },
+    {
+      "path": "derived_data/shanghai_residential_measures.csv",
+      "bytes": 4470022,
+      "sha256": "eaf2232be4b9a6919dc6bcaa77cf454c568d16da270891571319835d7cd511b0"
+    },
+    {
+      "path": "derived_data/shanghai_rivers_km.csv",
+      "bytes": 21875,
+      "sha256": "a6b3ebb06423ed78a988665ab68f674ca6b587b8c0a36d925fc3980e68a6a2bf"
+    },
+    {
+      "path": "derived_data/shanghai_water_km.csv",
+      "bytes": 1529890,
+      "sha256": "c37971afe4f2e321e7e92ef7f0ee7d0790ef8e9ceffac40395f536f80758bfe6"
+    },
+    {
+      "path": "derived_data/subdaily.csv",
+      "bytes": 5623,
+      "sha256": "50e5d55f354dbcf91727748a4d20f0758d29076d2f973bb209ff76dae5783bf5"
+    },
+    {
+      "path": "derived_data/table_1.csv",
+      "bytes": 434,
+      "sha256": "33a3b04d938f25027adc3b294a30291ac676bcac768233435554532d413904ff"
+    },
+    {
+      "path": "derived_data/table_2.csv",
+      "bytes": 241,
+      "sha256": "872a8c30e43a1b323e84dcf5bf2cb04855ae36806d11c0f3b346fbe455d06e56"
+    },
+    {
+      "path": "derived_data/table_S1.csv",
+      "bytes": 274,
+      "sha256": "7b9fd418526cc07707cf33c57a752eaedd89edecaa4d3437f33ae9b1a819ee32"
+    },
+    {
+      "path": "derived_data/table_S10.csv",
+      "bytes": 470,
+      "sha256": "a38d74f7c496985099bbadcc6c61b47c72d7dde2a54058512f51c882bf1f1c45"
+    },
+    {
+      "path": "derived_data/table_S2.csv",
+      "bytes": 182,
+      "sha256": "5ee536e698d5b8af88ab7a95915eb710ac49e350a8e27cc609ddb1fdac8e8db6"
+    },
+    {
+      "path": "derived_data/table_S3.csv",
+      "bytes": 315,
+      "sha256": "0ec9fc39f2fbd43f6fdbc7b1c0ab8c29a0563355573b1a317d956d022f991cb5"
+    },
+    {
+      "path": "derived_data/table_S4.csv",
+      "bytes": 197,
+      "sha256": "02cfae300896caa63dfd8b526aa35f66ce231e91a7475c4608702d7534ddc09a"
+    },
+    {
+      "path": "derived_data/table_S5.csv",
+      "bytes": 265,
+      "sha256": "c449794af4f4567c359d1256341930bb2c418698cfca88f3ea62fd06bbdf7d6a"
+    },
+    {
+      "path": "derived_data/table_S6.csv",
+      "bytes": 318,
+      "sha256": "9b88e40cb46e8994d1ed137acab74371cc6070da32021fd742af088d537d8ec5"
+    },
+    {
+      "path": "derived_data/table_S7.csv",
+      "bytes": 319,
+      "sha256": "c9559e9aa3cc1b9c1b7c9d2ecfb0a82ccacba821dc781bc35a383a09051f0d79"
+    },
+    {
+      "path": "derived_data/table_S8.csv",
+      "bytes": 201,
+      "sha256": "8aef1f26841da7954293808d70f32b5ad955618ed2039a6fd8c70dd0847b0c9d"
+    },
+    {
+      "path": "derived_data/table_S9.csv",
+      "bytes": 411,
+      "sha256": "c11d9a8f685164cf70e6db2cdfe843dd39fe99af56733ac3dc83a75f5d09a3ed"
+    },
+    {
+      "path": "derived_data/travel.csv",
+      "bytes": 5818,
+      "sha256": "85478b84a3f6fc4c96447d7d1a48163bc9af73718ca069a954c11d92f5b4922d"
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 265,
+      "sha256": "d2b8583085c06e03c12ff3a25e93c17f546867377bcba2ea7a652840dd34e5c5"
+    },
+    {
+      "path": "figures/Fig1.pdf",
+      "bytes": 38085,
+      "sha256": "7dd47cebf1add85a068e3bea3099976fe9fdd74f17e8d6a4f0ee594bc22ff2b8"
+    },
+    {
+      "path": "figures/Fig2.pdf",
+      "bytes": 536555,
+      "sha256": "6d78294ff898dd421da0922c6b882026d4daa1edf77fd1d3d0dd55d07d375bea"
+    },
+    {
+      "path": "figures/Fig3.pdf",
+      "bytes": 1641266,
+      "sha256": "1a096bb61c9532f3ff11d3b5457368188db703c213be12a8daf192be89ece95e"
+    },
+    {
+      "path": "figures/Fig4.pdf",
+      "bytes": 41743,
+      "sha256": "7a8f1781d0610a517a8cf2de9096b14f069a868659825b7b9edd3880c8b256be"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1091,
+      "sha256": "0f1d965120dc1fd5a1dd0d8f54d1cf2841d07ad1a5acc1da3d179d65ebce320f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5438,
+      "sha256": "8c28875d8b0212a36cd09b2595aaa54181f8ed86e693e9a9f0237a394ece6c58"
+    },
+    {
+      "path": "scripts/beijing.py",
+      "bytes": 5947,
+      "sha256": "b9908f3b73cd741038f28dd3e6b4c62bfff7fad626457e99ae20edfc279c5a7f"
+    },
+    {
+      "path": "scripts/concentrated.py",
+      "bytes": 5189,
+      "sha256": "5a912ee90aa8d097da5d0e50b89e177af7fb78cd256cdfd129937b925e5625b0"
+    },
+    {
+      "path": "scripts/figures.py",
+      "bytes": 26379,
+      "sha256": "972e68c7622136c0fd25340f86dbc8cbaafd4e302644fa7dc5ea97786ac0ab08"
+    },
+    {
+      "path": "scripts/graph_archive.py",
+      "bytes": 4576,
+      "sha256": "6474b55923075b83efcd0a9cf6ccfd53066c3316159a6e80fc9cb1fb09f7ce5e"
+    },
+    {
+      "path": "scripts/paths.py",
+      "bytes": 503,
+      "sha256": "95795a45e978910944e42090a7d7b188bc2357bd7e1a1b754ceb568ec8654f95"
+    },
+    {
+      "path": "scripts/permutations.py",
+      "bytes": 4038,
+      "sha256": "d2c3d4f03073dbf75af733e94d43905d4babd82ef292250781b8e70fa2e2204e"
+    },
+    {
+      "path": "scripts/refit.py",
+      "bytes": 4183,
+      "sha256": "392dc201252e6fc901f81ca4e41ebadac077e82a9fb7a8da15a793a2f274871c"
+    },
+    {
+      "path": "scripts/regular.py",
+      "bytes": 7605,
+      "sha256": "45fca87569a90861c7587f7a1e6ec3d44c8fe93087384a6af7e69a2527352337"
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "bytes": 3343,
+      "sha256": "b0512cc7798e35e80e4c5a171d75a0ab91194e24097bcd55829b2612decde7b5"
+    },
+    {
+      "path": "scripts/shanghai.py",
+      "bytes": 3627,
+      "sha256": "124db3adfdab67cb8f288edb601ac770802d5d12392628a2a5f7e0a35f65eea5"
+    }
+  ]
+}
