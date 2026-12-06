@@ -1,0 +1,11 @@
+Measure,Beijing,Shanghai
+B1  Local residential supply,0.9664,0.8018
+B2  Walkable park area,0.9358,0.9219
+B3  All visits,0.4395,0.4439
+B4  Filtered visits,0.4595,0.5250
+B5  Rest-day ecological visits,0.6980,0.6664
+B5 net  Distance-discounted rest-day visits,0.8750,0.8003
+B6  Mixed-weekend ecological visits,0.6797,0.7359
+Change from B3 to B5,+0.2586,+0.2225
+B3 to B5 reversal share,31.69%,39.45%
+B3 to B6 reversal share,31.01%,50.62%
