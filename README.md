@@ -1,55 +1,55 @@
-# Work schedules change which neighbourhoods appear well served by urban parks
+# Longer breaks raise park activity while work schedules divide access
 
-Chenchen Wang (a,b,c,*)
+[![Zenodo Preprint Concept DOI](https://img.shields.io/badge/Zenodo%20Preprint-10.5281%2Fzenodo.24886150-1682D4)](https://doi.org/10.5281/zenodo.24886150)
+[![Zenodo Software Concept DOI](https://img.shields.io/badge/Zenodo%20Software-10.5281%2Fzenodo.24886551-1F6E5C)](https://doi.org/10.5281/zenodo.24886551)
+[![License: MIT](https://img.shields.io/badge/license-MIT-386951)](LICENSE)
 
-- a. Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China
-- b. Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China
-- c. University of Chinese Academy of Sciences, Beijing 100049, China
+**Chenchen Wang · Preprint 2.1.0 · Replication release v2.1.0 · December 2026**  
+Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences | Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation | University of Chinese Academy of Sciences  
+Corresponding author: `wangchengzhi22@mails.ucas.ac.cn` · [ORCID 0009-0005-4884-3861](https://orcid.org/0009-0005-4884-3861)
 
-* Corresponding author: wangchengzhi22@mails.ucas.ac.cn | ORCID: 0009-0005-4884-3861
-    
-## Reproduce the published comparisons
+A shared holiday can raise regional park activity while lower-income neighbourhoods see smaller gains. Across six OECD countries (271 regions), daily park mobility rose by +23.11 percentage points (pp; 95% CI 17.35 to 28.87) on three-day breaks and +28.40 pp (15.73 to 41.07) on four-day breaks relative to ordinary two-day weekends. Beijing weekends reassigned to work revealed a further penalty in central park welfare for low-income outer areas (−0.239 log points, *P* = 4.96×10⁻⁶). Across 589 US metropolitan counties, lower-income counties gained 7.30 pp less park activity on federal weekday holidays (−6.88 pp after conditioning on concurrent workplace mobility), while suburban low-income counties retained +1.95 pp higher workplace mobility during three-day breaks. Negative long-break contrasts over US Thanksgiving (−14.90 pp daily; −1.126 pp weekly) and Beijing's eight-day Golden Week (−0.182 log points) show that break duration is non-monotonic. Holding observed park journeys fixed, switching from equal-time to wage-weighted travel-time valuation flips outer Shanghai across parity (0.640 to 1.120) and widens Beijing's advantage (1.475 to 2.038).
 
-Create the environment from the repository root, then run the two scripts. Results appear in the local reproduced directory.
+## What is new in v2.1.0
 
-    conda env create -f environment.yml
-    conda activate temporal-green-justice
-    python -B scripts/reproduce.py
-    python -B scripts/figures.py
+1. **Transcontinental 7-country econometric suite (`v2_replication/`)**: Self-contained replication of all **61 fixed-effect models and 311 coefficients** across six OECD national panels (271 regions), 589 US metropolitan counties (daily mobility), 813 CONUS counties & 2,044 Chicago tracts (spatial atlas), 382 US metropolitan areas (weekly participation extensive margin, `+0.095 pp, P = 0.496`), and Beijing & Shanghai origin–destination park flows, matched working weekends, and travel-time valuation surfaces.
+2. **Upgraded publication-grade vector cartography (`figures_transcontinental/`)**: Complete 8-figure pure-vector plate (`Fig1`–`Fig6`, `ED_Fig1`–`ED_Fig2`, `159.20 mm`, embedded Times New Roman, `0` raster elements, `0` overlapping labels), incorporating US Census 1:500,000 state/county boundaries and Natural Earth 50m/10m coastlines and lakes (Lake Michigan & IL/IN/WI borders in the multi-scale global/CONUS/Chicago spatial atlas `Fig3_Global_US_Chicago_Spatial_Atlas.pdf`).
+3. **Full backwards compatibility with v1.0.0 (`derived_data/`, `scripts/reproduce.py`, `figures/`)**: All original Beijing & Shanghai baseline inequality, outer-rail reversal (`31.7%` / `39.4%`), and 200-permutation tests remain intact and runnable.
 
-The first script recalculates weighted Ginis and rank reversals from residential aggregates, checks fitted interaction contrasts against their uncertainty estimates and permutation draws, and calculates the matched change in Shanghai's evening commuter share. The second redraws all four vector figures, including the hexagonal rank-shift atlases and 800-dyad flow webs. The figure PDFs in figures/ provide the published comparison. Exact PDF bytes can depend on the graphics backend and font versions.
+## Reproduce all published results
 
-## Input tables
+### 1. Transcontinental suite (61 models / 311 coefficients)
 
-| Files in derived_data | Observation and units |
-| --- | --- |
-| Residential measures | One residential unit per row, without coordinates or identifiers. Population is the weight. B1/B2 are local supply measures. B3–B6 express daily visits per thousand residents. B5_net discounts trip distance. |
-| Inequality, reversals and curves | City, cohort and measure summaries, weighted Lorenz coordinates and within-ring means of citywide ranks. |
-| Districts, rail, rivers and water (km) | Municipal districts, OSM rail tracks, rivers and surface-water polygons in hexadecimal WKB using city-centred WGS84 azimuthal equidistant kilometres. Centres are Beijing (116.3974, 39.9087) and Shanghai (121.4737, 31.2304), longitude first. |
-| fig2_hexbin_and_radial and landmark_points_km | Uniform hexagonal rank-shift aggregates (`1.5 km` radius in Beijing; `1.2 km` in Shanghai), outer-rail radial reversal bands and geocoded landmark anchors in projected kilometres. |
-| fig3_od_rays_and_strips | Top 800 signed origin–park dyads per panel in projected kilometres (without raw origin identifiers or geographic coordinates) alongside full-sample distance-band shares across all signed pairs. |
-| Destination totals and subdaily | Matched Beijing park-level daily means and Shanghai flow totals per segment and calendar regime. |
-| Models, placebos and travel | Pair fixed-effects log coefficients, standard errors, reassigned-calendar coefficients and flow-weighted travel distances in kilometres. |
-| Origins, parks, matched days and coverage | Derived classifications and eligible dates keyed to the versioned source deposits for the optional refits. |
-| table_1, table_2 and table_S1 to table_S10 | Reported main and supplementary tables. Supplementary numeric fields preserve the precision of the published estimate records. |
+```sh
+cd v2_replication
+python -B replicate_analysis.py
+```
 
-## Refit the models from local source records
+Reads bundled de-identified panels (`inputs/`, with gzip-compressed US tract weekly ratios under 33 MB per file for standard Git hosting), re-estimates all 61 fixed-effect models and 311 coefficients, writes `reproduced/comparison.json`, and verifies exact identity against `outputs/V2_FLAGSHIP_ECONOMETRIC_MASTER.json`.
 
-Place the seven original BeijingParkFlow v1 files together in local_raw/beijing/ or set BEIJINGPARKFLOW_DIR to their directory. Place the original GreenMove v1 archive in local_raw/GreenMove.zip or set GREENMOVE_ZIP to its path. Obtain both from the source deposits below. These operations create large local intermediate data files in reproduced/local_inputs. PARK_RESULTS_DIR can point to a separate working disk for model refits.
+### 2. Baseline Beijing & Shanghai v1.0.0 checks
 
-    python -B scripts/refit.py beijing
-    python -B scripts/refit.py permutations
-    python -B scripts/refit.py regular
-    python -B scripts/refit.py shanghai
+```sh
+python -B scripts/reproduce.py
+```
 
-The Beijing command matches released positive flows to event strata and reconstructs active-pair support before fitting the matched models. Run it before the permutation command, which reuses its support files and deterministic draws. The regular-day command reads the Beijing source directly. The Shanghai command verifies the distributed archive checksum, reads complete network entries from local ZIP headers, and fits separate outcome models by calendar and period. Preserve the release-specific park and origin identifiers when reading the CSVs.
+Recalculates population-weighted residential Ginis (`+0.2586` Beijing; `+0.2225` Shanghai), outer-rail rank reversals, matched working-weekend permutations (`P = 0.00498` core pocket; `P = 0.1194` ecological), and Shanghai evening commuter share shifts (`+3.53 pp`).
 
-## Rights and attribution
+## Repository layout
 
-BeijingParkFlow v1 and GreenMove v1 provide the source mobility records. Both deposits specify CC BY 4.0. The residential measures, model summaries and flow contrasts are derived from these deposits. District polygons were transformed from the DataV administrative boundaries. Rail relation geometries, named rivers and generalized surface-water polygons are credited to OpenStreetMap contributors under ODbL. The MIT license covers the author's original work. The source attributions and terms accompany the derived maps and tables.
+| Path | Contents |
+|---|---|
+| `v2_replication/replicate_analysis.py` | End-to-end driver re-estimating all 61 models and 311 coefficients and verifying exact match |
+| `v2_replication/scripts/` | Econometric master builder (`build_v2_strict_fe_master.py`) and vector figure scripts |
+| `v2_replication/inputs/` | De-identified multi-country daily, weekly, and Chinese welfare panels (all files `< 33 MB`) |
+| `v2_replication/outputs/` | Audited `V2_FLAGSHIP_ECONOMETRIC_MASTER.json` and 7 plotting CSV datasets (`plot_data/`) |
+| `v2_replication/data/boundaries/` | Public-domain US Census 1:500k and Natural Earth 50m/10m cartographic boundaries |
+| `figures_transcontinental/` | Complete 8-figure publication pure-vector PDF plate (`159.20 mm` Times New Roman, incl. upgraded `Fig3` spatial atlas) |
+| `derived_data/`, `scripts/`, `figures/` | Preserved v1.0.0 Beijing & Shanghai baseline replication assets |
 
-- [BeijingParkFlow v1, Figshare](https://doi.org/10.6084/m9.figshare.35157523.v1)
-- [GreenMove v1, Figshare](https://doi.org/10.6084/m9.figshare.28581515.v1)
-- [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- [OpenStreetMap attribution and ODbL](https://www.openstreetmap.org/copyright)
-- [DataV district boundaries](https://geo.datav.aliyun.com/)
+## Empirical boundaries, declarations & attribution
+
+- **Scope & inference bounds**: Daily and weekly US panels are not individually linked (within-person rescheduling is unobserved); Beijing `anjuke2025` housing prices postdate mobility by one year and US ACS pools `2017–2021`; Haversine residual semivariograms (`1,424 km` across `813` CONUS counties; `83.8 km` across `2,038` Chicago tracts) motivate conservative two-way clustered standard errors; transit/shift-work policy bars in Fig. 6 represent illustrative scenario assumptions.
+- **Funding**: This research received no external funding.
+- **Competing interests**: The author declares no competing interests.
+- **Source data attribution**: [BeijingParkFlow v1 (Figshare)](https://doi.org/10.6084/m9.figshare.35157523.v1) · [GreenMove v1 (Figshare)](https://doi.org/10.6084/m9.figshare.28581515.v1) · [US Smartphone Park Use (Harvard Dataverse)](https://doi.org/10.7910/DVN/7Y8T11) · Google COVID-19 Community Mobility Reports · OpenStreetMap (ODbL) · US Census Bureau & Natural Earth (public domain). Code is released under the MIT License.
