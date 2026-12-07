@@ -1,0 +1,154 @@
+{
+  "created_utc": "2026-12-06T23:54:18Z",
+  "elapsed_sec": 93.44,
+  "n_requested": 16,
+  "n_succeeded": 16,
+  "n_failed": 0,
+  "total_bytes": 867191444,
+  "files": [
+    {
+      "key": "us_dataverse_readme",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10456391",
+      "path": "data\\raw_us_dataverse\\README_Park_Use_Tract_Ratios.txt",
+      "bytes": 5454,
+      "sha256": "15c565a6a7857595389eff2bc88b57f5b0e78bb777a13d6c2d9f1de06f37ee0a",
+      "status": "downloaded",
+      "elapsed_s": 2.28
+    },
+    {
+      "key": "us_weekly_2017",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10514930",
+      "path": "data\\raw_us_dataverse\\Park_Use_Tract_Weekly_Ratios_2017.tab",
+      "bytes": 12454251,
+      "sha256": "40fdc69b6d29bae71f0d6bb419f5feb212886639dd0fbbdd1f3fe076a923ebf8",
+      "status": "downloaded",
+      "elapsed_s": 6.43
+    },
+    {
+      "key": "us_weekly_2018",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10514929",
+      "path": "data\\raw_us_dataverse\\Park_Use_Tract_Weekly_Ratios_2018.tab",
+      "bytes": 129523887,
+      "sha256": "ec4fab85db1e5361d6cc6e2c4e3bea7e74869d18571ff8c9508239ecac9f96d0",
+      "status": "downloaded",
+      "elapsed_s": 44.55
+    },
+    {
+      "key": "us_weekly_2019",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10514931",
+      "path": "data\\raw_us_dataverse\\Park_Use_Tract_Weekly_Ratios_2019.tab",
+      "bytes": 129527206,
+      "sha256": "bf8e182cfc228b057707b72fcc91597fc54486ae4064bbf104d427ca8349d82d",
+      "status": "downloaded",
+      "elapsed_s": 53.8
+    },
+    {
+      "key": "us_weekly_2020",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10514928",
+      "path": "data\\raw_us_dataverse\\Park_Use_Tract_Weekly_Ratios_2020.tab",
+      "bytes": 132015866,
+      "sha256": "de6b3de8eed45be65a4bc84862471e89784d416e2bc72e82299f482307eb9351",
+      "status": "downloaded",
+      "elapsed_s": 50.46
+    },
+    {
+      "key": "us_weekly_2021",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10514927",
+      "path": "data\\raw_us_dataverse\\Park_Use_Tract_Weekly_Ratios_2021.tab",
+      "bytes": 129508978,
+      "sha256": "c62b919d54ed01a2e7a2a67bff2c47122e4519b22e7a466f35a9faba75844862",
+      "status": "downloaded",
+      "elapsed_s": 46.38
+    },
+    {
+      "key": "us_weekly_2022",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10514932",
+      "path": "data\\raw_us_dataverse\\Park_Use_Tract_Weekly_Ratios_2022.tab",
+      "bytes": 42346714,
+      "sha256": "dc51cfa3f33f94cde2956d2c5ba7679c6bdf182265baedb0516b4af0f2912fc2",
+      "status": "downloaded",
+      "elapsed_s": 23.94
+    },
+    {
+      "key": "google_mobility_zip",
+      "url": "https://www.gstatic.com/covid19/mobility/Region_Mobility_Report_CSVs.zip",
+      "path": "data\\raw_global_mobility\\Region_Mobility_Report_CSVs.zip",
+      "bytes": 98167694,
+      "sha256": "303a1d7ba631c1e66b5c0ff7e1f7b29a121c717d7e040b0e39664f5de2059447",
+      "status": "downloaded",
+      "elapsed_s": 21.05
+    },
+    {
+      "key": "census_gaz_tracts_2019",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2019_Gazetteer/2019_Gaz_tracts_national.zip",
+      "path": "data\\raw_us_census\\2019_Gaz_tracts_national.zip",
+      "bytes": 2111407,
+      "sha256": "d7d9861d676f5d9dfbfbb431c305832c04b57c01c4adc3c8994c30f32c79db16",
+      "status": "downloaded",
+      "elapsed_s": 2.47
+    },
+    {
+      "key": "census_gaz_counties_2019",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2019_Gazetteer/2019_Gaz_counties_national.zip",
+      "path": "data\\raw_us_census\\2019_Gaz_counties_national.zip",
+      "bytes": 141590,
+      "sha256": "882b867703f73d325368bde097ec812cc5d60bfe250710693faa38d1edd573c1",
+      "status": "downloaded",
+      "elapsed_s": 1.53
+    },
+    {
+      "key": "census_tract_crosswalk_2020_2010",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/tract/tab20_tract20_tract10_natl.txt",
+      "path": "data\\raw_us_census\\tab20_tract20_tract10_natl.txt",
+      "bytes": 18686287,
+      "sha256": "3c2ea8e13bf359349cc6ee042980e539d0a8032328ce8c5ae10679b9000e3d17",
+      "status": "downloaded",
+      "elapsed_s": 9.14
+    },
+    {
+      "key": "cdc_svi_2020_tracts",
+      "url": "https://svi.cdc.gov/Documents/Data/2020/csv/states/SVI_2020_US.csv",
+      "path": "data\\raw_us_census\\SVI_2020_US.csv",
+      "bytes": 60622841,
+      "sha256": "f894692de1338c97b268aa99c0ced561c6635f81cdbc2ba94e52de01c752b59b",
+      "status": "downloaded",
+      "elapsed_s": 23.84
+    },
+    {
+      "key": "cdc_svi_2020_counties",
+      "url": "https://svi.cdc.gov/Documents/Data/2020/csv/states_counties/SVI_2020_US_county.csv",
+      "path": "data\\raw_us_census\\SVI_2020_US_county.csv",
+      "bytes": 2284676,
+      "sha256": "96cad6a67f56fbbed8a1d04731027c6692143e9a086f129e3b4dcd9587b59482",
+      "status": "downloaded",
+      "elapsed_s": 2.86
+    },
+    {
+      "key": "census_acs_b19013_2021",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b19013.dat",
+      "path": "data\\raw_us_census\\acsdt5y2021-b19013.dat",
+      "bytes": 17960309,
+      "sha256": "b5ec13b99f90a3b5311693b5067914979f19b2963b33272865c864c026f0485a",
+      "status": "downloaded",
+      "elapsed_s": 6.53
+    },
+    {
+      "key": "census_acs_geos_2021",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/documentation/Geos20215YR.txt",
+      "path": "data\\raw_us_census\\Geos20215YR.txt",
+      "bytes": 91379628,
+      "sha256": "9505774d5a26320568dcbace294a101677a05a5bb832909483befe56596a9953",
+      "status": "downloaded",
+      "elapsed_s": 24.95
+    },
+    {
+      "key": "census_cbsa_delineation_2020",
+      "url": "https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2020/delineation-files/list1_2020.xls",
+      "path": "data\\raw_us_census\\list1_2020.xls",
+      "bytes": 454656,
+      "sha256": "95b389487efcd818d71ba2a992e1edd43af93228e70c2a9634fd152acb345409",
+      "status": "downloaded",
+      "elapsed_s": 1.81
+    }
+  ]
+}
