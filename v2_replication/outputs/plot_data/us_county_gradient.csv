@@ -1,0 +1,7 @@
+county_role,inc_tertile,mean,count
+core_county,High,11.928932576063021,71
+core_county,Low,-1.286364786784922,65
+core_county,Mid,5.579852654091706,66
+suburban_county,High,14.535696686746258,114
+suburban_county,Low,0.9236000141393997,89
+suburban_county,Mid,7.512223613456434,107
