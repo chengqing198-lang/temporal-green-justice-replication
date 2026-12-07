@@ -1,0 +1,20 @@
+lever,geography,metric,unit,source_beta,value,transform,source,source_path
+1,Beijing,1d rest,%,-0.184249,20.231516230243702,reverse log,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_pooled_3_5d_full_priced/ratio/coefs/rest_1d
+1,Beijing,"6d work, outer low",%,-0.08675,9.062398963602872,reverse log,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_6d_workrun_urban_builtup_only/coefs/work_6d_x_outer_low
+1,Beijing,"working weekend, outer low",%,-0.238669,26.95582432506113,reverse log,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_double_exclusion_matched_makeup_ref/coefs/work_x_outer_low
+2,Beijing,main effect,%,0.190099,20.936931929354277,log to percent,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_pooled_3_5d_full_priced/ratio/coefs/rest_3_5d
+2,Beijing,low-income gap,%,-0.047818,-4.669272678648765,log to percent,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_pooled_3_5d_full_priced/ratio/coefs/rest_3_5d_x_low
+3,Beijing,main effect,%,0.190099,20.936931929354277,log to percent,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_pooled_3_5d_full_priced/ratio/coefs/rest_3_5d
+3,Beijing,low-income gap,%,-0.047818,0.0,full offset assumed,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/beijing_pooled_3_5d_full_priced/ratio/coefs/rest_3_5d_x_low
+2,Shanghai,main effect,%,0.373977,45.35037194868496,log to percent,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/shanghai_rest_block_duration_x_income/ratio/coefs/r3d
+2,Shanghai,low-income gap,%,-0.095609,-9.11807050485157,log to percent,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/shanghai_rest_block_duration_x_income/ratio/coefs/r3d_x_low
+3,Shanghai,main effect,%,0.373977,45.35037194868496,log to percent,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/shanghai_rest_block_duration_x_income/ratio/coefs/r3d
+3,Shanghai,low-income gap,%,-0.095609,0.0,full offset assumed,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module4_china_micro_od_welfare_and_hedonic/shanghai_rest_block_duration_x_income/ratio/coefs/r3d_x_low
+2,US metros,main effect,pp,0.525472,0.525472,identity,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/income_x_holiday_duration/all_2017_2022/warm_vs_cold_3d/coefs/h3d_warm
+2,US metros,low-income gap,pp,-0.337006,-0.337006,identity,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/income_x_holiday_duration/all_2017_2022/warm_vs_cold_3d/coefs/h3d_warm_x_low
+3,US metros,main effect,pp,0.525472,0.525472,identity,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/income_x_holiday_duration/all_2017_2022/warm_vs_cold_3d/coefs/h3d_warm
+3,US metros,low-income gap,pp,-0.337006,0.0,full offset assumed,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/income_x_holiday_duration/all_2017_2022/warm_vs_cold_3d/coefs/h3d_warm_x_low
+2,Six OECD countries,main effect,pp of baseline mobility index,22.76671,22.76671,identity,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module3_global_6country_daily_duration/pooled_6countries_parks_excl_xmas/coefs/r3d
+2,US metros (pre-COVID),high-carless gap,pp,-0.217009,-0.217009,identity,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/carless_x_holiday_duration/pre_covid_warm_3d/coefs/h3d_warm_x_carless
+3,US metros (pre-COVID),high-carless gap,pp,-0.217009,0.0,full offset assumed,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/carless_x_holiday_duration/pre_covid_warm_3d/coefs/h3d_warm_x_carless
+2,US metros,gap as share of main effect,%,-0.337006,-64.13395956397295,100 * gap / main effect,STAGE2_GLOBAL_ECONOMETRIC_MASTER.json,module1_us_382metro_6yr_weekly/income_x_holiday_duration/all_2017_2022/warm_vs_cold_3d/coefs/h3d_warm_x_low
