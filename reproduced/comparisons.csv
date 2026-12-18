@@ -1,0 +1,30 @@
+city,comparison,value
+beijing,B1 Gini,0.9664375745596467
+beijing,B2 Gini,0.9358268523966559
+beijing,B3 Gini,0.4394665772835883
+beijing,B4 Gini,0.45951282740569377
+beijing,B5 Gini,0.698019752916977
+beijing,B5_net Gini,0.8749853376208483
+beijing,B6 Gini,0.6797412513697136
+beijing,B3 to B5 reversal share,0.31685393258426964
+beijing,B3 to B6 reversal share,0.3101123595505618
+shanghai,B1 Gini,0.8018492889658979
+shanghai,B2 Gini,0.9219318300481429
+shanghai,B3 Gini,0.44392552302599064
+shanghai,B4 Gini,0.5249741107321498
+shanghai,B5 Gini,0.6664246053426495
+shanghai,B5_net Gini,0.8003398018434681
+shanghai,B6 Gini,0.7359372973076239
+shanghai,B3 to B5 reversal share,0.39445300462249616
+shanghai,B3 to B6 reversal share,0.5061633281972265
+beijing,work_E_core percent,1.832035647719582
+beijing,work_E_core permutation p,0.004975124378109453
+beijing,work_E_core two-way p,0.02926317480369309
+beijing,rest_E_eco percent,-1.0621903497643717
+beijing,rest_E_eco permutation p,0.11940298507462686
+beijing,rest_E_eco two-way p,0.18637876833178427
+beijing,core_pocket work minus rest visits/day,5451.830397270198
+beijing,other work minus rest visits/day,-259307.85465299012
+beijing,pocket work minus rest visits/day,586.9937194186787
+beijing,pure_ecological work minus rest visits/day,-19558.48732066388
+shanghai,Evening commuter share change (pp),3.528914789631832
