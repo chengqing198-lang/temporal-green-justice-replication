@@ -10439,11 +10439,11 @@
         "valuation": "outer high-to-low income welfare ratio"
       },
       "sources": {
-        "global_county_weekly": "D:\\汇报展示\\paper3_scheme_a\\25_paper3d_welfare_duration_justice\\data\\processed",
-        "china_daily": "D:\\汇报展示\\paper3_scheme_a\\24_welfare_duration_income_funnel",
-        "frozen_statistics_and_map_geometry": "D:\\汇报展示\\paper3_scheme_a\\23_paper3c_temporal_green_justice\\stage3_nature_cities\\github_replication\\derived_data",
-        "valuation_and_crossover": "D:\\汇报展示\\paper3_scheme_a\\25_paper3d_welfare_duration_justice\\outputs\\stage3_figures\\plot_data",
-        "chicago_week_observations": "D:\\汇报展示\\paper3_scheme_a\\25_paper3d_welfare_duration_justice\\data\\raw_us_dataverse"
+        "global_county_weekly": "inputs/25_paper3d_welfare_duration_justice/data/processed",
+        "china_daily": "inputs/24_welfare_duration_income_funnel",
+        "frozen_statistics_and_map_geometry": "inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data",
+        "valuation_and_crossover": "inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data",
+        "chicago_week_observations": "inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse"
       }
     },
     "reference_comparisons": {
