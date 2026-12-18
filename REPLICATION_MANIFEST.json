@@ -1,5 +1,5 @@
 {
-  "title": "Work schedules change which neighbourhoods appear well served by urban parks",
+  "title": "Holiday schedules, work obligations and travel-time pricing divide urban park access",
   "author": "Chenchen Wang",
   "orcid": "0009-0005-4884-3861",
   "license": "MIT",
@@ -11,13 +11,13 @@
   "corresponding_author": "wangchengzhi22@mails.ucas.ac.cn",
   "derived_csv_count": 41,
   "derived_csv_bytes": 15608247,
-  "source_data_distribution": "Aggregate inputs and estimates only",
-  "figure_reproduction": "All four vector PDFs matched the archived originals byte for byte.",
+  "source_data_distribution": "Panels, origin summaries, map geometries and estimates",
+  "figure_reproduction": "Eight article plates under figures_transcontinental",
   "files": [
     {
       "path": "CITATION.cff",
-      "bytes": 835,
-      "sha256": "720f9c7f8737cd8908428cb1827ed49a5cec8f35a359b3866ddc136d040952c6"
+      "bytes": 1563,
+      "sha256": "29f78bcf6673837a0cecdde64a47b27bc5c5a9d70ebcf1aa5b5d30398e675664"
     },
     {
       "path": "derived_data/beijing_destination_totals.csv",
@@ -250,14 +250,59 @@
       "sha256": "7a8f1781d0610a517a8cf2de9096b14f069a868659825b7b9edd3880c8b256be"
     },
     {
+      "path": "figures_transcontinental/ExtendedFigure1.pdf",
+      "bytes": 83533,
+      "sha256": "9bf8aa578eaa8da63c8111d558b9ef2a206fca9d3d8dfbda7c7bae63d251dc0f"
+    },
+    {
+      "path": "figures_transcontinental/ExtendedFigure2.pdf",
+      "bytes": 68989,
+      "sha256": "ecb82e0e723c469743da090a2e8b1ce15192782cf81b3bea3b0fef517740df5d"
+    },
+    {
+      "path": "figures_transcontinental/Figure1.pdf",
+      "bytes": 61732,
+      "sha256": "21c553a22a99b8467f109a3c54d8250669fe49af5b319b04a300878e3e291ef2"
+    },
+    {
+      "path": "figures_transcontinental/Figure2.pdf",
+      "bytes": 802385,
+      "sha256": "23d4b257b54241812635243ab50bf6d2d8d6f6cd0ea64f3c1f7ca208eeb5f19e"
+    },
+    {
+      "path": "figures_transcontinental/Figure3.pdf",
+      "bytes": 73278,
+      "sha256": "cde6c7a526a28f869130f5c3a957e662d8b47f27ba1fca89ce3ece31ec2c5a5c"
+    },
+    {
+      "path": "figures_transcontinental/Figure4.pdf",
+      "bytes": 1997107,
+      "sha256": "46e7b65013ef4693a9bafa3736f76877576d43ea84079940f1645c01309e90eb"
+    },
+    {
+      "path": "figures_transcontinental/Figure5.pdf",
+      "bytes": 796443,
+      "sha256": "6cad4bfbf568a8de8721948ba495580946a8c3b0f5de73c7ef67f9c6d9195c2b"
+    },
+    {
+      "path": "figures_transcontinental/Figure6.pdf",
+      "bytes": 75352,
+      "sha256": "0973a7816b37d6f15158ac8ad1deefbd2fc8f515edd66383a9c69da23809b164"
+    },
+    {
       "path": "LICENSE",
       "bytes": 1091,
       "sha256": "0f1d965120dc1fd5a1dd0d8f54d1cf2841d07ad1a5acc1da3d179d65ebce320f"
     },
     {
       "path": "README.md",
-      "bytes": 5438,
-      "sha256": "8c28875d8b0212a36cd09b2595aaa54181f8ed86e693e9a9f0237a394ece6c58"
+      "bytes": 6374,
+      "sha256": "99dfffb98d71cb690699804d6f5099f13a64a53c098313604de4e6d1a1650db7"
+    },
+    {
+      "path": "reproduced/comparisons.csv",
+      "bytes": 1384,
+      "sha256": "8576a491e39c949e9ca2c61a2a9ea415d96d7775d6264a62ed26263303e743c2"
     },
     {
       "path": "scripts/beijing.py",
@@ -308,6 +353,592 @@
       "path": "scripts/shanghai.py",
       "bytes": 3627,
       "sha256": "124db3adfdab67cb8f288edb601ac770802d5d12392628a2a5f7e0a35f65eea5"
+    },
+    {
+      "path": "v2_replication/data/boundaries/cb_2020_us_county_20m.zip",
+      "bytes": 893148,
+      "sha256": "9394913edbd6f72791b06b84509e59ea2d275d10b73ae27ef87df3bdb061890c"
+    },
+    {
+      "path": "v2_replication/data/boundaries/cb_2020_us_state_20m.zip",
+      "bytes": 188558,
+      "sha256": "1d872779cbfa2c2bf828850664aa9593a35844205e2e4bed5aeb78affb8da050"
+    },
+    {
+      "path": "v2_replication/data/boundaries/cb_2020_us_state_500k.zip",
+      "bytes": 3548589,
+      "sha256": "dcc877984a3e4d59c1ee8d068b6681517c545e0c1827b7e78a7c2c7cbb167da6"
+    },
+    {
+      "path": "v2_replication/data/boundaries/ne_10m_lakes.zip",
+      "bytes": 2349685,
+      "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+    },
+    {
+      "path": "v2_replication/data/boundaries/ne_110m_admin_0_countries.zip",
+      "bytes": 214976,
+      "sha256": "0f243aeac8ac6cf26f0417285b0bd33ac47f1b5bdb719fd3e0df37d03ea37110"
+    },
+    {
+      "path": "v2_replication/data/boundaries/ne_50m_admin_0_countries.zip",
+      "bytes": 799734,
+      "sha256": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139"
+    },
+    {
+      "path": "v2_replication/data/boundaries/ne_50m_lakes.zip",
+      "bytes": 252615,
+      "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3"
+    },
+    {
+      "path": "v2_replication/environment.json",
+      "bytes": 411,
+      "sha256": "e6cc2586fda5123ddd41a6963dba557822f6d648807f0250ac9c69376efc808e"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_destination_totals.csv",
+      "bytes": 79652,
+      "sha256": "0125196059508c217341579091231271d8bcf47539d0f0fdfe58376f71157e8c"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_districts_km.csv",
+      "bytes": 136121,
+      "sha256": "5055b0b1f37c2738681a767fda90494d030be8e485df4ba8356b9133ab29f88e"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_matched_days.csv",
+      "bytes": 6300,
+      "sha256": "1f55f53312629eb29d0fcb5b40f0de7675a10df29d8af09d014e5300c4a9b6e0"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_models.csv",
+      "bytes": 112831,
+      "sha256": "9fed7a19878b5cfb634dc3bd455f577742e6172868badf07d72e722418507946"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_origins.csv",
+      "bytes": 461834,
+      "sha256": "29fd3762d60b571119c7bdabe6cf9fb5e882270adc265505316bd01b143436c8"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_parks.csv",
+      "bytes": 23606,
+      "sha256": "887e177695ef08a681197acf5f7b6415b795234c79bf85ff4aa4099a8364b843"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_rail_km.csv",
+      "bytes": 238665,
+      "sha256": "be186e99a3d1e7b215e7d221f2db318d546599fc67d4bf68198b98c117bde1e0"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_residential_measures.csv",
+      "bytes": 1209328,
+      "sha256": "0c6634e50ba62979fbb9b622f3ba577be65c42d861f9500fabde3f2036b334b0"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_rivers_km.csv",
+      "bytes": 89355,
+      "sha256": "4a246660d4c913a95e89a83a7e20803544cf8a2458e48b51da37862dcd08c897"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/beijing_water_km.csv",
+      "bytes": 689586,
+      "sha256": "839b432abcc3a0803f9dfe31f5172121a30e8d311a98b0c3aa6d6bdb814b3ab1"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/curves.csv",
+      "bytes": 52473,
+      "sha256": "b8496cea55e45d42c601a8ad8b85d9e795ae6f489e88c8ea0433c2166f404d0d"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/fig2_hexbin_and_radial.csv",
+      "bytes": 1701009,
+      "sha256": "728a1a9e1c981117fe99e1053d6de7dc4f88db26bbe1ae038e588730eba64fa9"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/fig3_od_rays_and_strips.csv",
+      "bytes": 659334,
+      "sha256": "0d85ae3d323c03dad8ea55da450f947b9c4acb46f7e132508fb3381744485052"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/inequality.csv",
+      "bytes": 503348,
+      "sha256": "98996aaf9fb1ca0597e84f5f9c83df55056efb310455073691f5f1abdc4fcaed"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/landmark_points_km.csv",
+      "bytes": 815,
+      "sha256": "dacfec35fcacff8695623228a2a34dee3dd77ae786dc3c14edb960d1db4f47bc"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/placebos.csv",
+      "bytes": 31940,
+      "sha256": "bd2724dfcd025b0e33c3a5edf0b9d73af56bd6a5f986f982526f186e1e6ad692"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/reversals.csv",
+      "bytes": 2283973,
+      "sha256": "fa8e907682511ba65a423edf23e7782b3192416e3e248b923a24fb040e52761b"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_coverage.csv",
+      "bytes": 37533,
+      "sha256": "73ee9678b8a4edca0a01f7ff743fbe2b90f996ca98ba0f38b834dc206d5445a9"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_districts_km.csv",
+      "bytes": 111147,
+      "sha256": "9bb0e4756f25928528a025bc500d2f9a561e76dd5034e5dd0623ef3093311339"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_matched_days.csv",
+      "bytes": 2242,
+      "sha256": "8e19733ded010d8861c26eaaf814014526daed12101025888565abc7ab4b1d6d"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_models.csv",
+      "bytes": 122777,
+      "sha256": "520c9366ad5e51e49db4d9eaa9192c7b0e9ddf7e4d94dd3bf1a8c9abb4d0b8a9"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_origins.csv",
+      "bytes": 745384,
+      "sha256": "abb8670af54d863b5e0db7c63401a058c6b265b2324f8a484c7a4a7ab100f8b0"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_parks.csv",
+      "bytes": 9924,
+      "sha256": "215c7a35c960acee19f4cc8a84deed8bdd657e5a7f46e00899fa8c8de26d1e9e"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_rail_km.csv",
+      "bytes": 262215,
+      "sha256": "e2019a9a16dd4b0647f8267328f2ac96b3b356fdd2dfbb1943a3f81edd2e7c80"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_residential_measures.csv",
+      "bytes": 4470022,
+      "sha256": "eaf2232be4b9a6919dc6bcaa77cf454c568d16da270891571319835d7cd511b0"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_rivers_km.csv",
+      "bytes": 21875,
+      "sha256": "a6b3ebb06423ed78a988665ab68f674ca6b587b8c0a36d925fc3980e68a6a2bf"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/shanghai_water_km.csv",
+      "bytes": 1529890,
+      "sha256": "c37971afe4f2e321e7e92ef7f0ee7d0790ef8e9ceffac40395f536f80758bfe6"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/subdaily.csv",
+      "bytes": 5623,
+      "sha256": "50e5d55f354dbcf91727748a4d20f0758d29076d2f973bb209ff76dae5783bf5"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_1.csv",
+      "bytes": 434,
+      "sha256": "33a3b04d938f25027adc3b294a30291ac676bcac768233435554532d413904ff"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_2.csv",
+      "bytes": 241,
+      "sha256": "872a8c30e43a1b323e84dcf5bf2cb04855ae36806d11c0f3b346fbe455d06e56"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S1.csv",
+      "bytes": 274,
+      "sha256": "7b9fd418526cc07707cf33c57a752eaedd89edecaa4d3437f33ae9b1a819ee32"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S10.csv",
+      "bytes": 470,
+      "sha256": "a38d74f7c496985099bbadcc6c61b47c72d7dde2a54058512f51c882bf1f1c45"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S2.csv",
+      "bytes": 182,
+      "sha256": "5ee536e698d5b8af88ab7a95915eb710ac49e350a8e27cc609ddb1fdac8e8db6"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S3.csv",
+      "bytes": 315,
+      "sha256": "0ec9fc39f2fbd43f6fdbc7b1c0ab8c29a0563355573b1a317d956d022f991cb5"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S4.csv",
+      "bytes": 197,
+      "sha256": "02cfae300896caa63dfd8b526aa35f66ce231e91a7475c4608702d7534ddc09a"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S5.csv",
+      "bytes": 265,
+      "sha256": "c449794af4f4567c359d1256341930bb2c418698cfca88f3ea62fd06bbdf7d6a"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S6.csv",
+      "bytes": 318,
+      "sha256": "9b88e40cb46e8994d1ed137acab74371cc6070da32021fd742af088d537d8ec5"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S7.csv",
+      "bytes": 319,
+      "sha256": "c9559e9aa3cc1b9c1b7c9d2ecfb0a82ccacba821dc781bc35a383a09051f0d79"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S8.csv",
+      "bytes": 201,
+      "sha256": "8aef1f26841da7954293808d70f32b5ad955618ed2039a6fd8c70dd0847b0c9d"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/table_S9.csv",
+      "bytes": 411,
+      "sha256": "c11d9a8f685164cf70e6db2cdfe843dd39fe99af56733ac3dc83a75f5d09a3ed"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/derived_data/travel.csv",
+      "bytes": 5818,
+      "sha256": "85478b84a3f6fc4c96447d7d1a48163bc9af73718ca069a954c11d92f5b4922d"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/scripts/figures.py",
+      "bytes": 26379,
+      "sha256": "972e68c7622136c0fd25340f86dbc8cbaafd4e302644fa7dc5ea97786ac0ab08"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/archive/github_replication/SHA256SUMS.txt",
+      "bytes": 5677,
+      "sha256": "64b6a1f9ae68c6a6001173e4968f132353670b71a32ea3878f493aa31a47b3e2"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/data/processed/beijing_residential_units_enriched.parquet",
+      "bytes": 1400132,
+      "sha256": "278f18b68dc24b771ddf0920299a1cd2fcac51f290ef686003345d9e9432f11c"
+    },
+    {
+      "path": "v2_replication/inputs/23_paper3c_temporal_green_justice/data/processed/shanghai_voronoi_units.parquet",
+      "bytes": 5582923,
+      "sha256": "f89ad18fcccce1d22aff9b9ca0d5084615033fb4b8f74f369c70faba6144cbe6"
+    },
+    {
+      "path": "v2_replication/inputs/24_welfare_duration_income_funnel/beijing_400d_welfare_panel.csv",
+      "bytes": 2062222,
+      "sha256": "7a5d02a3616038f1e8365894a087c17d46e806fb733c639ea074a780b8370b92"
+    },
+    {
+      "path": "v2_replication/inputs/24_welfare_duration_income_funnel/shanghai_90d_4seg_welfare_panel.csv",
+      "bytes": 1005149,
+      "sha256": "f1ba70f72c64c695078b33ecd4da1c1c462c5a924a21f3b4daf168eb81fa09e2"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/processed/global_6country_daily_mobility_2020_2022.parquet",
+      "bytes": 817870,
+      "sha256": "ed7ed16e37c87a3076a94fc0bf6c9389bfb819244631b1d35ab9c60657705743"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/processed/us_498city_weekly_inc_panel.parquet",
+      "bytes": 17581774,
+      "sha256": "35b11ef259aed445f142d61e65826e8124ced1d86006a8c73387cc20b403276c"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/processed/us_counties_master.parquet",
+      "bytes": 264393,
+      "sha256": "3dcc724ab693f73c260ac131f98200cacd68fcfa03d584adde2ba7d533d00f35"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/processed/us_county_daily_mobility_2020_2022.parquet",
+      "bytes": 2905284,
+      "sha256": "c070bbd3bfdbb4cfffcc4a5c00fa82cc0c7d564d87aff6b5672f1d51f1f3d23e"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/processed/us_tracts_2019_master.parquet",
+      "bytes": 6607625,
+      "sha256": "7740a8dc5480600c0b857081d41011705703f619663f85cd5f5fc07c41c4af3a"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/original_hashes.json",
+      "bytes": 233,
+      "sha256": "13f3aa6d63142ef038227c7bade95865115bb43a54d62bbb5d8df949c1b02dfa"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_2017.tab.gz",
+      "bytes": 2940909,
+      "sha256": "75f47a9f0f825cde625f4c180df15656869e55616078cebf9917a6a7462b25dc"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_2018.tab.gz.part01",
+      "bytes": 17000000,
+      "sha256": "8d53db19bc6c1495172bf14f2be1bd58cbbbb56910d4d2bcdb2877e729ed09a6"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_2018.tab.gz.part02",
+      "bytes": 15278504,
+      "sha256": "d102451d68117f69bd774219bfd76626c10d36b2617788d9508bffe2cb4855e8"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_2019.tab.gz.part01",
+      "bytes": 17000000,
+      "sha256": "599c5cad00f129a27165b51471953902b22c73a1cc897a4152296b950c8dc966"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_2019.tab.gz.part02",
+      "bytes": 15327741,
+      "sha256": "9cbcf74af01f9a81cb5bdd817ff2a68ca58cfa3aeaa5bdf611e10e0823aca001"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/data/raw_us_dataverse/README_Park_Use_Tract_Ratios.txt",
+      "bytes": 5454,
+      "sha256": "15c565a6a7857595389eff2bc88b57f5b0e78bb777a13d6c2d9f1de06f37ee0a"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/inventory/inventory.json",
+      "bytes": 2305,
+      "sha256": "b1a7bb4b8c869652e1fdd3adae24db9601ad84edb85f38123a49ed133c6ee4ea"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig1a_global_6country_duration.csv",
+      "bytes": 11983,
+      "sha256": "414cb7ee00dba0a9e075f1b46aab0f82e69465b482cd6d2e620f6f9a61d23832"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig1b_china_bj_sh_duration.csv",
+      "bytes": 4779,
+      "sha256": "5ca7b5fd33c802485b912c5f79a9ceb6af49d0731614528d205a7ad2071628b1"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig2a_us_382metro_warm_cold.csv",
+      "bytes": 4810,
+      "sha256": "2f484998979dba9782492d49f494127df1d2104290f9a0b38d2a0c0fcd9c33ac"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig2b_us_589county_mechanism.csv",
+      "bytes": 4557,
+      "sha256": "7877441e3c16a9b921bb26076e764aa56f23de7df693ca94bf6f55c2c10ffaf8"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig2c_us_57742tracts_horse_race.csv",
+      "bytes": 3626,
+      "sha256": "ac88ba6f77902d52fa8387c32833b85e5efba31a19bc23180cdd8d7710169dca"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig3a_china_causal_synergies.csv",
+      "bytes": 4979,
+      "sha256": "ce8b3a2e3be5fd171e5e4c0400e070d2e029e595709b9f74dbb276e95dc6cb1a"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig3b_beijing_landcap_vs_cs.csv",
+      "bytes": 1504,
+      "sha256": "5e890d4898039eb2c6246c2762c3760783249d77afcafcce403a40e3fbeb6962"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/fig4a_vot_phase_grid_bj_sh.csv",
+      "bytes": 49971,
+      "sha256": "2c603d571ce80312520428fa9bb0f4aebaaf00cf5b1d9d8d6d74529b77e85168"
+    },
+    {
+      "path": "v2_replication/inputs/25_paper3d_welfare_duration_justice/outputs/reference/plot_data/PLOT_DATA_AUDIT.json",
+      "bytes": 35676,
+      "sha256": "ce7d003b3b1aa7159f30c56648133785f221597e0480f804b18d2c23c413ca91"
+    },
+    {
+      "path": "v2_replication/inputs/additional/beijing_flows.parquet",
+      "bytes": 86523,
+      "sha256": "c6bc97ae990454c747230b9785bc4e4094f22535790bc2c33d71e0a5b8301a6f"
+    },
+    {
+      "path": "v2_replication/inputs/additional/beijing_support.parquet",
+      "bytes": 286741,
+      "sha256": "e06a2cb777a5a27e1f2b6eec0f25a4d673c7ec8aad4057ac0f13029f141b0a2d"
+    },
+    {
+      "path": "v2_replication/inputs/additional/calendar.csv",
+      "bytes": 11724,
+      "sha256": "4f004ff2022ac28e199712ee36a9a30045d595428627dd95cb1135029486fe9a"
+    },
+    {
+      "path": "v2_replication/inputs/additional/gamma.json",
+      "bytes": 52,
+      "sha256": "ba911dd26a4759e8d08e2e706a5fb6ea278d14d2eb7b34bb079e82d30026d75d"
+    },
+    {
+      "path": "v2_replication/inputs/additional/shanghai_2014_calendar_and_weather.csv",
+      "bytes": 26007,
+      "sha256": "0e5403674fbc458e81ee44e2ef7013eaabd0eb22beb2b96e5fd6f270ab27ab21"
+    },
+    {
+      "path": "v2_replication/inputs/additional/shanghai_flows.parquet",
+      "bytes": 660616,
+      "sha256": "a2bd099031246c85feb75a128c09359f48d43b8e7e81ddf6f9210845b79ab4b9"
+    },
+    {
+      "path": "v2_replication/inputs/additional/shanghai_support.parquet",
+      "bytes": 1252200,
+      "sha256": "0055f7c84e7a33e3eaa7db392f1832667f1d42f2cfb67b36b13d709f4ba3e8e0"
+    },
+    {
+      "path": "v2_replication/outputs/bootstrap_direct_check.json",
+      "bytes": 997,
+      "sha256": "e0ff3289207d15e894480d09cdc295b1236bdb197013f384b5ecdb2310148eeb"
+    },
+    {
+      "path": "v2_replication/outputs/paired.json",
+      "bytes": 411,
+      "sha256": "dc4e9179ce5a35cf8863398bca36205555093f7eb20ffea3414c24b4282afacd"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/beijing_crossover.csv",
+      "bytes": 1504,
+      "sha256": "5e890d4898039eb2c6246c2762c3760783249d77afcafcce403a40e3fbeb6962"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/regressions.csv",
+      "bytes": 41775,
+      "sha256": "f851f0c19aa9dd7b34f3ce0443b8c44bed5444a1aa595123be6281f46ef5f8d5"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/shanghai_parity.csv",
+      "bytes": 13274,
+      "sha256": "c41ef792bc4541db4738bd40876f7673e2de8bb1e07a04053a6be13f44dcbf4f"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/us_county_gradient.csv",
+      "bytes": 284,
+      "sha256": "97401c32474a3bf639735b3e0aabdd75621e393211d1aaa11652183e0595b8bc"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/us_county_spatial_holiday_lift.csv",
+      "bytes": 206343,
+      "sha256": "300b5170a9b6dc4eec5e73549c3159a1f04e10339f41f9586b552671a9b59b60"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/us_megacity_tracts_spatial.csv",
+      "bytes": 714457,
+      "sha256": "047a89c4bf98ed7cc952143ad33cc987b9bc6674fb30e4eb13541885546f4043"
+    },
+    {
+      "path": "v2_replication/outputs/plot_data/valuation_grid.csv",
+      "bytes": 49971,
+      "sha256": "2c603d571ce80312520428fa9bb0f4aebaaf00cf5b1d9d8d6d74529b77e85168"
+    },
+    {
+      "path": "v2_replication/outputs/sensitivity.json",
+      "bytes": 3928,
+      "sha256": "66739e9f71e02305a1e6270149cc3388ad84f2d15f862eb1a18df85779af8d90"
+    },
+    {
+      "path": "v2_replication/outputs/tables/T422_1_seven_country_daily_institutional_calendar.csv",
+      "bytes": 743332,
+      "sha256": "b42c4565b5c4ca6f9a9544cc0a4786ea49b12afa32661ccaf9273e270d3c841b"
+    },
+    {
+      "path": "v2_replication/outputs/tables/T422_2_natural_week_vs_holiday_centered_7d.csv",
+      "bytes": 62844,
+      "sha256": "e9cb252c6136eb411cc73035452c42093be169ea0f280602e7eecb8088f7a0ef"
+    },
+    {
+      "path": "v2_replication/outputs/tables/T422_3_beijing_loeo_makeup_weekends.csv",
+      "bytes": 15025,
+      "sha256": "6dd960b40ea3412a1bbe50e6e8d8fb30c3f71cfe7ccf6ad83e77ba6129bfd3e5"
+    },
+    {
+      "path": "v2_replication/outputs/tables/T422_4_beijing_shanghai_common_support_coverage.csv",
+      "bytes": 7606,
+      "sha256": "a047ffbbd59e52a0c451b664327c6c435689b4bb1bfeb8a0b1ab48d5d2b72a7c"
+    },
+    {
+      "path": "v2_replication/outputs/tables/T422_5_vot_origin_cluster_bootstrap_grid.csv",
+      "bytes": 99337,
+      "sha256": "2620d3cfb4eebb9a30ba7d7aaaf7fcc4d1aa51695287067e7957c7e599e211fa"
+    },
+    {
+      "path": "v2_replication/outputs/tables/T422_6_vot_indeterminate_zone_summary.csv",
+      "bytes": 10553,
+      "sha256": "210f967a04bf4f2e867ac5e0e55b011918e396bb59ab7ab1cd36cbee7652fb96"
+    },
+    {
+      "path": "v2_replication/outputs/V2_FLAGSHIP_ECONOMETRIC_MASTER.json",
+      "bytes": 327193,
+      "sha256": "e1ede56447021a4a53cdc190c83f80d114ec47c40f09b876ac9e545ddc51a85a"
+    },
+    {
+      "path": "v2_replication/replicate_analysis.py",
+      "bytes": 2044,
+      "sha256": "1d3a5be7af7917c8def7738c7b49cfaed61acc18241adebfb2017dfd376a9dbb"
+    },
+    {
+      "path": "v2_replication/scripts/base.py",
+      "bytes": 1365,
+      "sha256": "a175edb546d6a5d6ff835bccfa2fb05e96bd642892115a755612d0a46f239638"
+    },
+    {
+      "path": "v2_replication/scripts/bootstrap.py",
+      "bytes": 3599,
+      "sha256": "20bb805926199e02dac305108f7ed43e94553eee4542b2cf690d2fdf7d08735e"
+    },
+    {
+      "path": "v2_replication/scripts/build_paper2b_figures_pro.py",
+      "bytes": 39695,
+      "sha256": "df6b014e0602f47ba108e542ab1edd686356779cc9563475c981e095ab40507b"
+    },
+    {
+      "path": "v2_replication/scripts/build_v2_figures.py",
+      "bytes": 76,
+      "sha256": "8ea34b63803cd087624723bb1135aa88fbdd07b71805f4c686e781b2b5dcfd3a"
+    },
+    {
+      "path": "v2_replication/scripts/build_v2_strict_fe_master.py",
+      "bytes": 22575,
+      "sha256": "6768278c734aa5ae44eefceda906d335a275a76b83ccdcc024b7a2840f9fa715"
+    },
+    {
+      "path": "v2_replication/scripts/derive_origins.py",
+      "bytes": 5597,
+      "sha256": "881ad7e297cff35b1dba5660d9a2c76202a5b0efeb828a313ebbd58bbe3895f9"
+    },
+    {
+      "path": "v2_replication/scripts/direct_check.py",
+      "bytes": 1604,
+      "sha256": "91e19e0c096607783ebdea4693a425c255415067749117358ee65830b787c87e"
+    },
+    {
+      "path": "v2_replication/scripts/events.py",
+      "bytes": 2253,
+      "sha256": "e3c400f921df5ff5b93c40ed638548bcbfbd3eda93240f7e5af04ef632144c73"
+    },
+    {
+      "path": "v2_replication/scripts/figure6.py",
+      "bytes": 3595,
+      "sha256": "b2acb40293bb5500453da263bbdc9a4d3272d6707d50c1ee481fee278c683fb3"
+    },
+    {
+      "path": "v2_replication/scripts/institutions.py",
+      "bytes": 8011,
+      "sha256": "e8b039a9718def358d82c0392f6261b148c1045477a4aa0a2bbfdf6ad33b0ee9"
+    },
+    {
+      "path": "v2_replication/scripts/sensitivity.py",
+      "bytes": 3048,
+      "sha256": "ad928ca14f42e91186b00202cc4513f1dfdda8f8d8ceb8fdb655d6a25398fb92"
+    },
+    {
+      "path": "v2_replication/scripts/style_lock.py",
+      "bytes": 1863,
+      "sha256": "f78169870dbc16d64df32797dbe9bd3f5ca3e6ab5858a2099540287d37c25f48"
+    },
+    {
+      "path": "v2_replication/scripts/support.py",
+      "bytes": 1861,
+      "sha256": "1ea7f88083153f971f94c69c47faff9aed30dea431619252551225b64234953a"
+    },
+    {
+      "path": "v2_replication/scripts/verify_figure_data.py",
+      "bytes": 1225,
+      "sha256": "0c0d82420e612f7d7f158ae34a20985b218ddc34475976dc03f9e8978775bfc2"
+    },
+    {
+      "path": "v2_replication/scripts/windows.py",
+      "bytes": 8499,
+      "sha256": "cf5f2dc0a8487d0f0392c867b9998f714217ffcebfa8c51cd7f9e2acaf097936"
     }
-  ]
+  ],
+  "version": "2.2.0"
 }

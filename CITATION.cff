@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software and the accompanying paper when using these materials."
-title: "Longer breaks raise park activity while work schedules divide access — Transcontinental Open Replication Package"
+title: "Holiday schedules, work obligations and travel-time pricing divide urban park access — Transcontinental Open Replication Package"
 type: software
 authors:
   - family-names: Wang
@@ -8,8 +8,8 @@ authors:
     email: wangchengzhi22@mails.ucas.ac.cn
     orcid: "https://orcid.org/0009-0005-4884-3861"
     affiliation: "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China | Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China | University of Chinese Academy of Sciences, Beijing 100049, China"
-version: "2.1.0"
-date-released: "2026-12-07"
+version: "2.2.0"
+date-released: "2026-12-18"
 license: MIT
 doi: "10.5281/zenodo.24886551"
 repository-code: "https://github.com/chengqing198-lang/temporal-green-justice-replication"
@@ -24,11 +24,11 @@ keywords:
   - spatial equity
 preferred-citation:
   type: article
-  title: "Longer breaks raise park activity while work schedules divide access"
+  title: "Holiday schedules, work obligations and travel-time pricing divide urban park access"
   authors:
     - family-names: Wang
       given-names: Chenchen
       orcid: "https://orcid.org/0009-0005-4884-3861"
   year: 2026
-  version: "2.1.0"
+  version: "2.2.0"
   doi: "10.5281/zenodo.24886150"
