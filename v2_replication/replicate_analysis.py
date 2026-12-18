@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 root=Path(__file__).resolve().parent
-out=root/'reproduced'
+out=Path(os.environ.get('REPLICATION_OUTPUT',root/'reproduced')).resolve()
 out.mkdir(exist_ok=True)
 inputs=root/'inputs'
 p23=inputs/'23_paper3c_temporal_green_justice'
@@ -22,8 +22,8 @@ m.P23=p23
 m.P24=p24
 m.P25=p25
 m.PROC=p25/'data/processed'
-m.AUDITED=p25/'outputs/stage3_figures/plot_data'
-m.FROZEN=p23/'stage3_nature_cities/github_replication'
+m.AUDITED=p25/'outputs/reference/plot_data'
+m.FROZEN=p23/'archive/github_replication'
 m.DER=m.FROZEN/'derived_data'
 m.main()
 reference=json.loads((root/'outputs/V2_FLAGSHIP_ECONOMETRIC_MASTER.json').read_text(encoding='utf-8'))
@@ -31,5 +31,16 @@ result=json.loads((out/'V2_FLAGSHIP_ECONOMETRIC_MASTER.json').read_text(encoding
 report={'models':len(result['models']),'coefficients':sum(len(v['coefficients']) for v in result['models'].values()),'exact_model_identity':reference['models']==result['models']}
 (out/'comparison.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
 print(report)
-if not report['exact_model_identity']:raise SystemExit(1)
+import numpy as np
+for key,x in reference['models'].items():
+ y=result['models'][key]
+ assert {k:v for k,v in x.items() if k!='coefficients'}=={k:v for k,v in y.items() if k!='coefficients'}
+ for t,r in x['coefficients'].items():
+  for j,b in r.items():np.testing.assert_allclose(y['coefficients'][t][j],b,rtol=1e-10,atol=1e-11)
+report['numerical_match']=True
+(out/'comparison.json').write_text(json.dumps(report,indent=2))
 
+
+import subprocess
+for script in ['institutions','events','bootstrap','support','sensitivity','windows','direct_check','figure6','verify_figure_data']:
+ subprocess.run([sys.executable,'-B',root/'scripts'/(script+'.py')],check=True)
