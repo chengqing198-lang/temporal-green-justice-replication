@@ -11,9 +11,9 @@ OUT = ROOT / 'outputs'
 PLOT = OUT / 'plot_data'
 P25 = ROOT / 'inputs' / '25_paper3d_welfare_duration_justice'
 PROC = P25 / 'data/processed'
-AUDITED = P25 / 'outputs/stage3_figures/plot_data'
+AUDITED = P25 / 'outputs/reference/plot_data'
 P24 = ROOT / 'inputs' / '24_welfare_duration_income_funnel'
-FROZEN = ROOT / 'inputs' / '23_paper3c_temporal_green_justice/stage3_nature_cities/github_replication'
+FROZEN = ROOT / 'inputs' / '23_paper3c_temporal_green_justice/archive/github_replication'
 DER = FROZEN / 'derived_data'
 MODELS = {}
 META = {}
@@ -178,7 +178,7 @@ def weekly():
         d[term+'_x_outer'] = d[term]*d.ring.isin(['suburban','exurban'])
     d['fake_hol'] = d.week_dt.dt.day.between(15,21)
     d['fake_x_low'] = d.fake_hol*low
-    META['weekly'] = dict(raw_metro_matched_tract_weeks=json.loads((P25/'outputs/stage1_foundation/STAGE1_GLOBAL_DATA_AUDIT.json').read_text('utf-8-sig'))['us_498city_weekly_2017_2022']['metro_matched_rows'],metros=d.CBSA.nunique(),weeks=d.Week.nunique(),tract_weeks=int(d.n_tracts.sum()),start=d.Week.min(),end=d.Week.max(),era_rule='Calendar years; archived-flag sensitivity uses 2020-03-01.')
+    META['weekly'] = dict(raw_metro_matched_tract_weeks=json.loads((P25/'outputs/inventory/inventory.json').read_text('utf-8-sig'))['us_498city_weekly_2017_2022']['metro_matched_rows'],metros=d.CBSA.nunique(),weeks=d.Week.nunique(),tract_weeks=int(d.n_tracts.sum()),start=d.Week.min(),end=d.Week.max(),era_rule='Calendar years; archived-flag sensitivity uses 2020-03-01.')
     d['h3d_warm'] = d.h3d*warm
     d['h3d_cold'] = d.h3d*(~warm)
     d['h3d_warm_x_low'] = d.h3d_warm*low
@@ -202,7 +202,16 @@ def chicago():
     for year in [2017,2018,2019]:
         path = P25 / f'data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_{year}.tab'
         if not path.exists(): path = P25 / f'data/raw_us_dataverse/Park_Use_Tract_Weekly_Ratios_{year}.tab.gz'
-        for chunk in pd.read_csv(path,sep='\t',dtype={'Tract_FIPS':str},chunksize=450000):
+        compression='infer'
+        if not path.exists():
+            from io import BytesIO
+            hashes=json.loads((path.parent/'original_hashes.json').read_text())
+            body=b''.join(x.read_bytes() for x in sorted(path.parent.glob(path.name+'.part*')))
+            if hashlib.sha256(body).hexdigest()!=hashes[path.name]:
+                raise ValueError('Missing or damaged input parts for '+path.name)
+            path=BytesIO(body)
+            compression='gzip'
+        for chunk in pd.read_csv(path,compression=compression,sep='\t',dtype={'Tract_FIPS':str},chunksize=450000):
             chunk['tract19'] = chunk.Tract_FIPS.str.strip("'").str.zfill(11)
             keep = chunk[chunk.tract19.isin(d.tract19)].merge(normal[['Week','month']],on='Week')
             blocks.append(keep[['tract19','Visit_Ratio','month']])

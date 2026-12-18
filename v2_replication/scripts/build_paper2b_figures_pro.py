@@ -9,8 +9,8 @@ PROJECT = Path(__file__).resolve().parents[1]
 ROOT = PROJECT
 OUT = ROOT / 'outputs'
 PLOT = OUT / 'plot_data'
-FROZEN = PROJECT/'inputs/23_paper3c_temporal_green_justice/stage3_nature_cities/github_replication'
-os.environ['MPLCONFIGDIR'] = str(PROJECT/'audit'/'mpl_cache')
+FROZEN = PROJECT/'inputs/23_paper3c_temporal_green_justice/archive/github_replication'
+os.environ['MPLCONFIGDIR'] = str(Path(os.environ.get('REPLICATION_OUTPUT',PROJECT/'reproduced'))/'audit/mpl_cache')
 os.environ['GDAL_DATA'] = str(Path(sys.executable).parent/'Library/share/gdal')
 import matplotlib as mpl
 mpl.use('Agg')
@@ -43,16 +43,12 @@ for attr,val in dict(M_INK=I,M_MUTED=M,INK=I,MUTED=M,RULE=RULE,TEAL=T,RUST=R,BLU
     setattr(old,attr,val)
 from style_lock import apply_style, finish, TAG_PT, LABEL_PT, GRID_LW, DATA_LW
 apply_style()
-FIG = PROJECT/'figures'
+FIG = Path(os.environ.get('REPLICATION_OUTPUT',PROJECT/'reproduced'))/'figures'
 CANONICAL_ATLAS = 'Fig3_Global_US_Chicago_Spatial_Atlas'
 STONE, CREAM, OD_LAND = '#E1DED6', '#F5F3EC', '#FAF8F4'
 US_LAND, WATER, OCEAN = '#F6F4ED', '#C8E0F0', '#D4E6F3'
 SHORE, PRIMARY, SLATE = '#4F7492', '#1F2D3A', '#64748B'
-NAMES = ['Fig1_China_Spatial_Hexbin_and_Baseline_Justice','Fig2_China_OD_Flow_Reallocation_Webs',
-    CANONICAL_ATLAS,
-    'Fig4_Global_and_China_Duration_Law','Fig5_Transcontinental_Exclusion_and_Holiday_Crossover',
-    'Fig6_Dual_Valuation_Reversal_and_Policy_Levers','ED_Fig1_US_382Metro_Extensive_vs_Daily_Mechanism',
-    'ED_Fig2_China_Lorenz_Permutations_and_Diurnal']
+NAMES = ['Figure5','Figure4','Figure2','Figure1','Figure3','Figure6','ExtendedFigure2','ExtendedFigure1']
 sheet,box = old.sheet,old.box
 master = json.loads((OUT/'V2_FLAGSHIP_ECONOMETRIC_MASTER.json').read_text('utf8'))
 frozen = master['metadata']['frozen_china']
@@ -380,7 +376,7 @@ def national_key(f,x,y):
 def china_note():
     bj=100*np.expm1(val('beijing/full/ratio','rest_3_5d'))
     sh=100*np.expm1(val('shanghai/ratio','r3d'))
-    return f'Beijing {bj:+.1f}%  ·  Shanghai {sh:+.1f}%'
+    return f'Beijing {bj:+.1f}%  ·  Qingming {sh:+.1f}%'
 
 
 @lru_cache(None)
@@ -438,7 +434,7 @@ def atlas_conus(f, rect):
     world = atlas_layer('ne_50m_admin_0_countries')
     # Include the Caribbean land visible at the southeast corner of the frame.
     neighbors = world[world.ADM0_A3.isin(['CAN','MEX','CUB','BHS'])].to_crs(5070)
-    neighbors.geometry.simplify(1400).plot(ax=a, color=STONE, edgecolor='#88929E', lw=.40, zorder=1)
+    neighbors.geometry.simplify(1400).intersection(sh.box(*frame)).plot(ax=a, color=STONE, edgecolor='#88929E', lw=.40, zorder=1)
     states = atlas_layer('cb_2020_us_state_500k')
     states = states[~states.STUSPS.isin(['AK','HI','PR','GU','VI','MP','AS'])].to_crs(5070)
     land = states.geometry.simplify_coverage(1500)
@@ -470,7 +466,7 @@ def atlas_conus(f, rect):
 
 
 def atlas(v):
-    f=sheet({'B1':162,'B2':168,'B3':182}[v])
+    f=sheet({'B1':162,'B2':168,'B3':185}[v])
     count=len(county_data())
     if v=='B1':
         head(f,4,5,'a','Three-day breaks across six national mobility panels')
@@ -479,7 +475,7 @@ def atlas(v):
         txt(f,6,85,'Ochre · city welfare ratios (%)',7,O,True)
         txt(f,72,85,china_note(),7)
         rule(f,91)
-        head(f,4,97,'b','Federal holiday park lift')
+        head(f,4,97,'b','Holiday weekday contrast')
         head(f,103,97,'c','Income gradient')
         us_map(f,(2,102,96,48))
         txt(f,7,153,f'{count} counties · lift (pp)',6.6)
@@ -490,7 +486,7 @@ def atlas(v):
             txt(f,102,149+i*5,f'{label}    '+ '   '.join(f'{grad.loc[role,q]:+.2f}' for q in ['Low','Mid','High']),6.0,col,True)
         txt(f,102,159,'US counties · equal month weights (pp)',6.2,M)
     elif v=='B2':
-        head(f,4,5,'a','Federal holiday park lift in metropolitan counties')
+        head(f,4,5,'a','Holiday weekday contrast in metropolitan counties')
         us_map(f,(4,9,151,88),True)
         txt(f,7,99,'Same-county, same-month change (pp)',7,M)
         ramp(f,94,96,51,DIV,['≤−25','0','≥25'])
@@ -508,7 +504,7 @@ def atlas(v):
         txt(f,89,160,f'March 2020 split: {val("weekly/archive_pre/season","warm_x_low"):+.3f} / {val("weekly/archive_post/season","warm_x_low"):+.3f} pp',6.5,I,True)
     else:
         head(f,4,5,'a','Three-day park lift (pp)')
-        head(f,81,5,'b','Federal holiday park lift')
+        head(f,81,5,'b','Holiday weekday contrast')
         atlas_world(f,(4,10,73,41))
         atlas_conus(f,(82,9,73,44))
         national_key(f,5,53)
@@ -604,7 +600,7 @@ def fig4():
     f=sheet(118)
     head(f,4,6,'a','Six-country daily mobility')
     head(f,82,6,'b','Chinese park welfare ratios')
-    txt(f,10,13,'271 regions · two-day weekend reference',6.8,M)
+    txt(f,10,13,'269 regions · two-day weekend reference',6.8,M)
     txt(f,88,13,'Ecological relative to pocket parks (%)',6.8,M)
     a=box(f,13,24,61,62)
     b=box(f,93,24,59,62)
@@ -652,7 +648,7 @@ US=[('Warm holiday','county/season','hol_warm'),('Warm × suburban','county/seas
     ('Warm × low','county/season','hol_warm_x_low'),('All holidays × low','county/all','hol_x_low'),
     ('Work-adjusted × low','county/adjusted','hol_x_low'),('3 d work × sub. × low','county/rest_work','r3d_x_sub_low'),
     ('Thu vs Tue','county/placebo','is_thu')]
-CN=[('Beijing 3–5 d × low','beijing/full/ratio','rest_3_5d_x_low'),('Shanghai 3 d × low','shanghai/ratio','r3d_x_low'),
+CN=[('Beijing 3–5 d × low','beijing/full/ratio','rest_3_5d_x_low'),('Qingming × low','shanghai/ratio','r3d_x_low'),
     ('Work × outer','beijing/matched/cbd','work_x_outer'),('Work × outer × low','beijing/matched/cbd','work_x_outer_low'),
     ('Beijing 6 d work','beijing/work/urban','work_6d')]
 
@@ -660,7 +656,7 @@ CN=[('Beijing 3–5 d × low','beijing/full/ratio','rest_3_5d_x_low'),('Shanghai
 def fig5():
     f=sheet(134)
     head(f,4,5,'a','Holiday access and work schedules')
-    txt(f,6,13,'589 US counties · mobility (pp)',7.4,I,True)
+    txt(f,6,13,'US counties · 536 in weekday models (pp)',7.4,I,True)
     txt(f,82,13,'Chinese park welfare (log points)',7.4,I,True)
     forest(f,(31,19,32,42),US,(-22,38),[-20,0,20])
     forest(f,(111,19,30,42),CN,(-.4,.24),[-.3,0,.2],3)
@@ -682,59 +678,8 @@ def fig5():
 
 
 def fig6():
-    f=sheet(126)
-    head(f,4,5,'a','Shanghai · value of travel time')
-    head(f,81,5,'b','Calendar and access policies')
-    txt(f,8,13,'Outer-area welfare, high / low income',6.8,M)
-    z=read('valuation_grid')
-    p=z[z.city=='shanghai'].pivot(index='k_vot',columns='eta',values='outer_high_to_low')
-    a=box(f,15,21,56,48)
-    surface=a.contourf(p.columns,p.index,p.to_numpy(),levels=np.linspace(.63,1.17,160),norm=TwoSlopeNorm(vmin=.63,vcenter=1,vmax=1.17),cmap=LinearSegmentedColormap.from_list('phase',[T,WARM,R]),extend='both',antialiased=False)
-    surface.set_edgecolor('face')
-    surface.set_linewidth(.14)
-    parity=read('shanghai_parity')
-    a.plot(parity.eta,parity.k_vot,color=I,lw=1.25)
-    a.text(.09,.55,'Pro-poor',color=WHITE,weight='bold',fontsize=7.8)
-    a.text(.735,.92,'Pro-rich',color=I,weight='bold',fontsize=7,ha='right')
-    a.annotate('1.00×',(.62,.66),(.42,.8),fontsize=6.8,arrowprops=dict(arrowstyle='-',color=I,lw=.6))
-    a.set(xlim=(0,.75),ylim=(0,1),xticks=[0,.25,.5,.75],yticks=[0,.5,1],xlabel='Income elasticity (η)',ylabel='Wage fraction (k)')
-    txt(f,6,86,'Equal-time → monetary valuation',7.4,I,True)
-    for i,(city,c) in enumerate([('shanghai',T),('beijing',B)]):
-        s=z[z.city==city].set_index(['eta','k_vot']).outer_high_to_low
-        txt(f,7,94+7*i,city.title(),7,c,True)
-        txt(f,35,94+7*i,f'{s.loc[0,0]:.3f}  →  {s.loc[.7,1.]:.3f}',7.5,I,True)
-    txt(f,7,112,'Monetary endpoint: η = 0.70, k = 1.',6.6,M)
-    txt(f,84,13,'1   Remove compressed rest schedules (%)',6.8,I,True)
-    one=[('1 d rest','beijing/full/ratio','rest_1d'),('6 d work','beijing/work/urban','work_6d'),('Work × outer × low','beijing/matched/cbd','work_x_outer_low')]
-    two=[('Six OECD (pp)','global/pooled/parks_pct','r3d',None),('Beijing (%)','beijing/full/ratio','rest_3_5d','rest_3_5d_x_low'),
-         ('Shanghai (%)','shanghai/ratio','r3d','r3d_x_low'),('US warm (pp)','county/season','hol_warm','hol_warm_x_low'),('US all (pp)','county/all','hol_wkday','hol_x_low')]
-    def bars(rect,labels,values,gaps,lim):
-        ax=box(f,*rect)
-        ax.axvline(0,color=G,lw=.65)
-        for i,(v,g) in enumerate(zip(values,gaps)):
-            ax.barh(i,v,height=.49,color=T)
-            ax.text(v+1.2,i,f'{v:+.1f}',va='center',fontsize=6,color=T,weight='bold')
-            if g is not None:
-                ax.barh(i,g,height=.49,color=R)
-                ax.text(g-1.2,i,f'{g:+.1f}',ha='right',va='center',fontsize=6,color=R)
-        ax.set(yticks=range(len(labels)),yticklabels=labels,ylim=(len(labels)-.5,-.5),xlim=lim,xticks=[])
-        ax.tick_params(axis='y',length=0,labelsize=6.4)
-        for sp in ['left','bottom']:ax.spines[sp].set_visible(False)
-    bars((110,18,43,23),[r[0] for r in one],[100*np.expm1(-val(m,t)) for _,m,t in one],[None]*3,(0,40))
-    txt(f,84,48,'2   Longer breaks and the low-income gap',6.8,I,True)
-    v=[]; gaps=[]
-    for _,m,t,gt in two:
-        tf=(lambda b:100*np.expm1(b)) if m.startswith(('beijing','shanghai')) else float
-        v.append(tf(val(m,t)))
-        gaps.append(tf(val(m,gt)) if gt else None)
-    bars((104,54,50,41),[r[0] for r in two],v,gaps,(-27,59))
-    txt(f,87,99,'Main gain',6.4,T,True)
-    txt(f,111,99,'Low-income gap',6.4,R,True)
-    txt(f,84,107,'3   Transit and shift-work equalization',6.8,I,True)
-    txt(f,84,114,'Full offset of the income gap is assumed.',6.5,M)
-    txt(f,84,120,'Main gains refer to the reference groups.',6.5,M)
-    return f
-
+    from figure6 import draw
+    return draw()
 
 def ed1():
     f=sheet(138)
@@ -752,7 +697,7 @@ def ed1():
     fake=next(r['beta'] for r in additive if r['term']=='fake_hol')
     txt(f,6,75,f'Before March 2020: strict Thanksgiving {val("weekly/archive_pre/holiday_season_adjusted","h4d"):+.3f} pp; additive-FE midmonth placebo {fake:+.3f} pp.',6.5,M)
     rule(f,79)
-    head(f,4,85,'b','589 US counties · income, car access and work schedules')
+    head(f,4,85,'b','US counties · 536 in weekday models · income, vehicles and work')
     rows=[('Household log income (per SD)','county/continuous','hol_x_zinc'),('Zero-vehicle share (per SD)','county/continuous','hol_x_znoveh'),
           ('Holiday workplace mobility','county/work','hol_wkday'),('3 d work × suburban × low','county/rest_work','r3d_x_sub_low')]
     forest(f,(52,93,78,29),rows,(-38,12),[-30,-20,-10,0,10])
@@ -816,6 +761,10 @@ def main():
         if sys.argv[1:] and str(idx) not in sys.argv[1:]:
             continue
         print('Rendering',name,flush=True)
+        if name=='Figure6':
+            import subprocess
+            subprocess.run([sys.executable,'-B',Path(__file__).with_name('figure6.py')],check=True)
+            continue
         f=func()
         finish(f)
         path=FIG/name

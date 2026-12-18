@@ -19,7 +19,8 @@ DATA_LW = 1.25
 
 def apply_style():
     for name in ("times.ttf", "timesbd.ttf", "timesi.ttf", "timesbi.ttf"):
-        font_manager.fontManager.addfont(str(Path("C:/Windows/Fonts") / name))
+        if not (Path(__import__("os").environ.get("WINDIR","/Windows")) / "Fonts" / name).is_file():continue
+        font_manager.fontManager.addfont(str(Path(__import__("os").environ.get("WINDIR","/Windows")) / "Fonts" / name))
     mpl.rcParams.update({
         "font.family": FONT, "font.size": TICK_PT, "pdf.fonttype": 42,
         "pdf.compression": 9, "mathtext.fontset": "stix", "axes.labelsize": LABEL_PT,
